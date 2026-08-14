@@ -21,7 +21,7 @@ function App() {
     setAnswer("");
 
     try {
-      const response = await fetch("http://localhost:8000/ask", {
+      const response = await fetch("https://ask-my-note-1.onrender.com/ask", {
         method: "POST",
 
         headers: {
